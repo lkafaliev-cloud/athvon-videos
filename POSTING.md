@@ -38,3 +38,11 @@ All 31 videos are scheduled. Times are Europe/Berlin. Do NOT upload any of these
 
 Launch day 2026-12-24: 9 posts, all published. From 2026-12-26: 2 per day at US evening times, 00:30 and 02:30 Berlin (18:30 and 20:30 New York). Last one: 2027-01-05 02:30.
 The app trailer is NOT scheduled (only after launch).
+
+## Slideshows (batch 2)
+| Slideshow | Date | Time (Berlin) | TikTok | Instagram | YouTube |
+|---|---|---|---|---|---|
+| C06 New Year gym survival guide | 2026-12-28 | 01:30 (19:30 New York) | photo post, 8 slides, TikTok adds music | carousel, 4:5 slides (slides-ig/C06) | Short, video version (videos/C06-slideshow.mp4) |
+
+Not scheduled yet: C01, C02, C03, C04, C05 and the skits S01–S08.
+C02 slide 05: the mascot's flame covers one word of the text ("and"). Fix that slide before C02 goes out.

@@ -1,4 +1,4 @@
-# Batch 2 (not scheduled yet)
+# Batch 2 (C06 scheduled 2026-12-28, the rest not yet)
 
 ## Von skits (videos/S01–S08.mp4)
 | # | Caption |
@@ -12,7 +12,7 @@
 | S07 | That's not a squat. That's a curtsy 💀 Full reps > ego reps.\n\n#egolifting #gymhumor #squats #gymtok #fitnesstok #fyp |
 | S08 | Von checking your protein at 11 p.m. 😳 Aim for about 0.7 g per lb.\n\n#protein #highprotein #gymtok #fitnesstok #nutrition #fyp |
 
-## Slideshows (slides/C01–C06/*.jpg, TikTok photo mode)
+## Slideshows (slides/C01–C06/*.jpg, TikTok photo mode). C06 is scheduled (see POSTING.md); the rest are not.
 | # | Caption |
 |---|---------|
 | C01 | Foods with more protein than an egg 🥚 Save this for your next grocery run 📌\n\n#highprotein #proteinfoods #groceryhaul #fitnesstok #nutritiontips #fyp |
